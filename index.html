@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Namita Roy Portfolio</title>
+  <style>
+    * { box-sizing: border-box; margin:0; padding:0; }
+    body { font-family: Arial, sans-serif; color:#; background:#fff; }
+    header { max-width:960px; margin:0 auto; padding:20px; display:flex; justify-content:space-between; align-items:center; }
+    .brand { font-weight:800; font-size:18px; color:#ef4444; }
+    header nav { display:flex; gap:20px; }
+    header a { text-decoration:none; color:#333; font-weight:600; }
+    .hero { max-width:960px; margin:40px auto; display:flex; justify-content:space-between; align-items:center; gap:20px; }
+    .hero-text h1 { font-size:28px; color:#2d3748; margin-bottom:10px; }
+    .hero-text p { color:#4a5568; margin-bottom:20px; line-height:1.5; }
+    .hero-text button { background:#ef4444; color:#fff; border:none; padding:10px 20px; border-radius:6px; cursor:pointer; font-weight:600; }
+    .hero img { width:150px; height:150px; border-radius:50%; object-fit:cover; }
+    section { max-width:960px; margin:40px auto; }
+    .posts, .works { display:grid; gap:20px; }
+    .posts { grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); }
+    .card { background:#f7fafc; padding:20px; border-radius:8px; }
+    .card h3 { margin-bottom:10px; }
+    .featured-item { display:flex; gap:20px; background:#f7fafc; padding:20px; border-radius:8px; }
+    .featured-item img { width:120px; height:80px; object-fit:cover; border-radius:6px; }
+    footer { text-align:center; padding:20px; color:#718096; }
+    footer .social { margin-top:10px; display:flex; justify-content:center; gap:16px; }
+    footer a { color:#333; text-decoration:none; font-size:18px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">Namita Roy</div>
+    <nav>
+      <a href="#works">Works</a>
+      <a href="#blog">Blog</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <div class="hero-text">
+      <h1>Hi, I am Namita Roy,<br> </h1>
+      <p>I am a professional digital marketer &front developer</p>
+      <button>Download Resume</button>
+    </div>
+    <img src="./images/namita.jpg" alt="Namita Roy", 10px/>
+  </div>
+
+  <section>
+    <h2>Recent posts</h2>
+    <div class="posts">
+      <div class="card">
+        <h3>Font Development Intern</h3>
+        <p style="color:#718096;font-size:14px;">01 sep 2025 | Panam Group</p>
+        <p>Designed & optimized custom fonts for digital platforms </p>
+      </div>
+      <div class="card">
+        <h3>Professional Digital Marketing Intern</h3>
+        <p style="color:#718096;font-size:14px;">29 April 2024| Creative It Institute</p>
+        <p>Handaling SEO,social media marketing,and digital campaigns to drive engagement</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="works">
+    <h2>Featured works</h2>
+    <div class="works">
+      <div class="featured-item">
+        <img src="./images/frontdevelopment.jpg" alt="Designing Dashboards">
+        <div>
+          <h3>Front development</h3>
+          <p style="color:#718096;font-size:14px;">202 | Dashboard</p>
+          <p **Front-End Development** -
+Built modern, responsive, and user-friendly web interfaces using HTML, CSS, and JavaScript, interactive features, and optimized performance for an improved user experience.
+        </p>
+        </div>
+      </div>
+      <div class="featured-item">
+        <img src="./images/SEO.jpg" alt="SEO">
+        <div>
+          <h3>SEO</h3>
+          <p style="color:#718096;font-size:14px;">2024|</p>
+          <p>**Search Engine Optimization (SEO)** 
+Improved website visibility and ranking on search engines by optimizing content, structure, and performance. Applied keyword research, meta tags, and responsive design best practices to enhance user engagement and organic traffic.
+</p>
+        </div>
+      </div>
+      <div class="featured-item">
+        <img src="./images/smm.jpg" alt="SMM">
+        <div>
+          <h3>SMM</h3>
+          <p style="color:#718096;font-size:14px;">2024| </p>
+          <p></p>**Social Media Marketing (SMM)** –
+Planned and executed targeted social media campaigns to boost brand awareness, audience engagement, and conversions. Managed content creation, scheduling, and analytics across multiple platforms to drive growth and build a strong online presence.
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="social">
+      
+      <a href="https://www.facebook.com/">
+        <img src="./images/fb image.jpg" width="30" alt="facebook">
+      </a>
+
+      <a href="https://www.instagram.com/">
+        <img src="./images/insta icon.webp" width="30" alt="instagram">
+      </a>
+    </div>
+    <p>©2025 Namita Roy.</p>
+  </footer>
+</body>
+</html>
